@@ -69,14 +69,9 @@ As many as your computer's memory allows. Hundreds at once is normal.
 **Is it safe?**
 Yes. It is open source and MIT licensed. The installer only copies the app and creates shortcuts. No admin rights needed.
 
-## Help, ideas and feedback
+## Help
 
-Join the **[💬 Discussions](https://github.com/RDShahzaib/Open-Sorce-bulk-image-convertor-/discussions)**:
-
-- **[❓ Q&A](https://github.com/RDShahzaib/Open-Sorce-bulk-image-convertor-/discussions/categories/q-a):** ask a question or report a problem
-- **[💡 Ideas](https://github.com/RDShahzaib/Open-Sorce-bulk-image-convertor-/discussions/categories/ideas):** suggest a new feature
-- **[🙌 Show and tell](https://github.com/RDShahzaib/Open-Sorce-bulk-image-convertor-/discussions/categories/show-and-tell):** share what you made
-- **[💬 General](https://github.com/RDShahzaib/Open-Sorce-bulk-image-convertor-/discussions/categories/general):** feedback and anything else
+Question or problem? Ask in **[💬 Discussions → Q&A](https://github.com/RDShahzaib/Open-Sorce-bulk-image-convertor-/discussions/categories/q-a)**.
 
 ## License
 
