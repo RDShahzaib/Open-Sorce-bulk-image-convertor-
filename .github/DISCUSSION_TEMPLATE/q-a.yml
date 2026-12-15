@@ -1,0 +1,30 @@
+title: "[Help] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for using **Open Source Image Converter**! Ask your question below and the community or the author will help.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question or problem
+      description: What are you trying to do, and what happens?
+      placeholder: "Example: HEIC photos from my iPhone don't open."
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: Output format
+      options: [PNG, JPEG, WEBP, SVG, BMP, ICO, GIF, TIFF, PDF, Not about a format]
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11"
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshot or extra details (optional)
+      description: You can paste a screenshot here.

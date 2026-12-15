@@ -1,0 +1,13 @@
+title: "[Show] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Show how you use **Open Source Image Converter**: your project, your workflow, a before/after.
+  - type: textarea
+    id: story
+    attributes:
+      label: What did you make or convert?
+    validations:
+      required: true
